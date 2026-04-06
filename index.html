@@ -1,0 +1,34 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Tour 360 - Homestay của Trọng</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+    <style>
+        #panorama { width: 100%; height: 100vh; } /* Full màn hình điện thoại */
+    </style>
+</head>
+<body>
+    <audio id="bgMusic" autoplay loop>
+        <source src="nhac-chill.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="panorama"></div>
+
+    <script>
+    pannellum.viewer('panorama', {
+        "type": "equirectangular",
+        "panorama": "san-vuon.jpg", // Thay đúng tên file ảnh của bạn
+        "autoLoad": true,
+        "title": "Vườn Bonsai Trọng Lê",
+        "author": "Đà Lạt Vibe",
+        "hotSpots": [
+            {
+                "pitch": -10, "yaw": 120, "type": "info", "text": "Khu vực Bonsai Nhật"
+            }
+        ]
+    });
+    </script>
+</body>
+</html>
